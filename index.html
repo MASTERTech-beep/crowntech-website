@@ -120,6 +120,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
 .trio{display:grid;gap:14px}
 .trio div{display:flex;gap:16px;align-items:center;padding:18px 20px;border:1px solid #3a342b;border-radius:14px}
 .trio b{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:50%;background:#d4a54c;color:#161412;font:800 15px Archivo,sans-serif}
+.ws{width:100%;height:auto;display:block;border-radius:18px;margin-bottom:6px}
 .trio span{font-size:15px;color:#c9c0b0}.trio strong{display:block;color:#fff;font-size:17px}
 @media(max-width:860px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -131,6 +132,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
     <p class="lead">Whether you are a small local business or an established organisation, we work closely with you to understand your needs and build a solution that fits.</p>
   </div>
   <div class="trio">
+    <img class="ws" src="images/workspace.svg" alt="Illustration of a Crowngold Tech workspace: laptops, a project plan and a coffee on a desk" width="560" height="420" loading="lazy">
     <div><b>01</b><p><strong>Technical skill</strong><span>Computer science and full stack development in-house.</span></p></div>
     <div><b>02</b><p><strong>Financial discipline</strong><span>Budgets managed so every rand works harder.</span></p></div>
     <div><b>03</b><p><strong>Business management</strong><span>Organised projects, and clients looked after from start to finish.</span></p></div>
@@ -147,6 +149,21 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
   <p class="kick">What we do</p>
   <h2>Everything your business needs online.</h2>
   <div class="grid4" id="svcs"></div>
+</div></section>
+
+<style>
+.ind{padding-top:0}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;margin-top:44px}
+.gal figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.gal img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
+.gal figcaption{padding:16px 18px 20px}
+.gal figcaption b{display:block;font:700 18px Archivo,sans-serif}
+.gal figcaption span{color:var(--mute);font-size:15px}
+</style>
+<section class="ind" id="industries"><div class="wrap">
+  <p class="kick">Industries we serve</p>
+  <h2>Built for the way your business runs.</h2>
+  <div class="gal" id="gal"></div>
 </div></section>
 
 <style>
@@ -267,6 +284,14 @@ const svcs=[
  ['cus','Custom solutions','Booking, ordering, membership and communication tools tailored to your industry and your goals.'],
  ['mkt','Marketing','Strategy, social media, branding and campaigns that make sure people know exactly what your business is and why it matters.']];
 document.getElementById('svcs').innerHTML=svcs.map(([k,t,d])=>`<div class="svc"><svg viewBox="0 0 44 44" fill="none" stroke="var(--gold)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">${ic[k]}</svg><h3>${t}</h3><p>${d}</p></div>`).join('');
+
+const gal=[
+ ['restaurant','Restaurants','Menus, online bookings and ordering that fill tables.'],
+ ['gym','Gyms','Member apps, class schedules and check-ins.'],
+ ['transport','Transport','Routes, live arrival times and bookings.'],
+ ['school','Schools','Parent portals, reports and school news.'],
+ ['retail','Retail and more','Online stores with products customers can buy any time.']];
+document.getElementById('gal').innerHTML=gal.map(([f,t,d])=>`<figure><img src="images/${f}.svg" alt="Illustration for ${t.toLowerCase()}" width="480" height="360" loading="lazy"><figcaption><b>${t}</b><span>${d}</span></figcaption></figure>`).join('');
 
 const mk=[
  ['Marketing strategy','We define your audience, goals and message, then put it into a clear plan you can follow.'],

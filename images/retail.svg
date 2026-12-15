@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" font-family="Inter,Arial,sans-serif">
+<rect width="480" height="360" fill="#f5f2ec"/>
+<rect x="30" y="40" width="250" height="250" fill="#fff" stroke="#e6dcc8"/>
+<path d="M30 40h250v40H30z" fill="#a8792a"/><g fill="#d4a54c"><path d="M30 80h31l-15 22zM92 80h31l-15 22zM154 80h31l-15 22zM216 80h31l-15 22z"/></g>
+<g fill="#e6dcc8"><rect x="50" y="180" width="210" height="8"/><rect x="50" y="260" width="210" height="8"/></g>
+<g><rect x="60" y="130" width="34" height="50" rx="4" fill="#161412"/><rect x="104" y="140" width="30" height="40" rx="4" fill="#e0574a"/><rect x="144" y="120" width="36" height="60" rx="4" fill="#4f7fb0"/><rect x="190" y="136" width="30" height="44" rx="4" fill="#d4a54c"/><rect x="228" y="146" width="24" height="34" rx="4" fill="#6aa84f"/>
+<rect x="64" y="214" width="40" height="46" rx="6" fill="#d4a54c"/><rect x="114" y="220" width="40" height="40" rx="6" fill="#161412"/><rect x="164" y="208" width="40" height="52" rx="6" fill="#e0574a"/><rect x="214" y="222" width="36" height="38" rx="6" fill="#a8792a"/></g>
+<g transform="translate(300 70)"><rect width="150" height="250" rx="22" fill="#161412"/><rect x="8" y="10" width="134" height="230" rx="16" fill="#fff"/>
+<rect x="20" y="26" width="110" height="80" rx="8" fill="#e9dfcc"/><path d="M50 90l20-30 20 30z" fill="#a8792a"/><circle cx="100" cy="50" r="8" fill="#d4a54c"/>
+<text x="20" y="128" font-size="12" font-weight="700" fill="#161412">Leather bag</text><text x="20" y="146" font-size="12" font-weight="700" fill="#a8792a">R 899</text>
+<rect x="20" y="196" width="110" height="28" rx="14" fill="#161412"/><text x="75" y="214" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">Add to cart</text></g>
+</svg>
