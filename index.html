@@ -44,7 +44,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
     <span><b>Crown<span>gold</span></b><small>TECH</small></span>
   </a>
   <nav>
-    <a href="#services">Services</a><a href="#marketing">Marketing</a><a href="#process">How we work</a><a href="#team">Team</a>
+    <a href="#services">Services</a><a href="#marketing">Marketing</a><a href="#process">How we work</a>
     <a class="btn solid" href="#contact">Get in touch</a>
   </nav>
 </div></header>
@@ -204,19 +204,6 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
   <div class="steps" id="steps"></div>
 </div></section>
 
-<style>
-.team{background:var(--card);border-block:1px solid var(--line)}
-.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:44px}
-.person{border:1px solid var(--line);border-radius:18px;padding:28px;background:var(--bg)}
-.av{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;background:var(--dark);color:#d4a54c;font:800 24px Archivo,sans-serif;margin-bottom:20px;border:3px solid var(--gold)}
-.person .role{color:var(--gold);font-weight:600;font-size:14px;margin-top:4px}
-.person p.d{color:var(--mute);font-size:15.5px;margin-top:12px}
-</style>
-<section class="team" id="team"><div class="wrap">
-  <p class="kick">The people behind the crown</p>
-  <h2>Meet the team.</h2>
-  <div class="people" id="people"></div>
-</div></section>
 
 <style>
 .ct .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,64px)}
@@ -268,7 +255,7 @@ footer nav a{color:#c9c0b0}
 </style>
 <footer><div class="wrap">
   <div><b>Crown<span>gold</span> Tech</b><p>Websites, apps and marketing built for your business.</p></div>
-  <nav><a href="#services">Services</a><a href="#marketing">Marketing</a><a href="#team">Team</a><a href="#contact">Contact</a></nav>
+  <nav><a href="#services">Services</a><a href="#marketing">Marketing</a><a href="#contact">Contact</a></nav>
   <p>© <span id="yr"></span> Crowngold Tech</p>
 </div></footer>
 
@@ -309,11 +296,6 @@ document.getElementById('mkg').innerHTML=mk.map(([t,d])=>`<div><h3>${t}</h3><p>$
 const st=[['Discover','We learn about your business and goals.'],['Design','We plan and design the look and flow.'],['Build','We develop your website or app.'],['Launch','We go live and get you started.'],['Grow','We market your business and track the results.']];
 document.getElementById('steps').innerHTML=st.map(([t,d],i)=>`<div><b>${i+1}</b><h3>${t}</h3><p>${d}</p></div>`).join('');
 
-const ppl=[
- ['LZ','Lunga Zondo','Chief Executive Officer','Lunga holds a BSc in Computer Science and Systems. He leads the company, sets the technical direction and makes sure every project is designed and built properly.'],
- ['BD','Bandile Dlamini','Chief Financial Officer','Bandile is a full stack web developer who builds both the front and back end of our websites and apps, while also managing the financial side of the company.'],
- ['BN','Brydley Nqindi','Chief Operating Officer','Brydley has a business management background. He oversees day-to-day operations, keeps projects organised and makes sure clients are looked after from start to finish.']];
-document.getElementById('people').innerHTML=ppl.map(([a,n,r,d])=>`<div class="person"><div class="av">${a}</div><h3>${n}</h3><p class="role">${r}</p><p class="d">${d}</p></div>`).join('');
 
 document.getElementById('yr').textContent=new Date().getFullYear();
 
